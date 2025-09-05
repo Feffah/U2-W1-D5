@@ -226,3 +226,10 @@ section article p {
 article div:first-child {
     width: 450px;
 }
+
+article div:first-child div:first-child {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+}
